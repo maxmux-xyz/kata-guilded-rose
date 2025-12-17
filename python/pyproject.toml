@@ -1,0 +1,18 @@
+[project]
+name = "kata"
+version = "0.1.0"
+description = "Kata exercises in Python"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "approvaltests",
+    "pytest-approvaltests",
+    "coverage",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "."]
+python_files = ["test_*.py", "*_test.py"]
